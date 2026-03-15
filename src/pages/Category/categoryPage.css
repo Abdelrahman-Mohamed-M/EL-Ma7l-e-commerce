@@ -1,0 +1,11 @@
+.products {
+  padding: 50px 0;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.container .products:last-child {
+  justify-content: center;
+}
